@@ -8,7 +8,7 @@
 </div>
 <!--- snake -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake">
 </div>
 <!--h2 without bottom border-->
 <div id="user-content-toc">
