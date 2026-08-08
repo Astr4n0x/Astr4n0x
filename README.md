@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=astr4n0x" alt="astr4n0x" /></a> </p>
 
-- 🔭 I’m currently working on **Hospital Management Software**
+- 🔭 I’m currently working on **Learning Management System**
 
 - 🌱 I’m currently learning **MERN Stack**
 
