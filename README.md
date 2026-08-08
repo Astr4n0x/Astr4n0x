@@ -56,7 +56,7 @@
 <!--- stats (end) -->
 <!--- trophy (start) -->
 <div align="center">
-  <img align="center" width="84%" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Astr4n0x&theme=onedark;row=1&amp;column=7&amp;margin-h=15&amp;margin-w=5&amp;no-bg=true" alt="TROPHY">
+  <img align="center" width="84%" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Astr4n0x&theme=onedark" alt="TROPHY">
 </div>
 <!--- trophy (start) -->
 <p></p>        
